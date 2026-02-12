@@ -86,12 +86,6 @@ Esses dados podem ser organizados de forma a facilitar consultas, manutenções 
 
 \## 📷 Evidências do Processo
 
-
-
-> \*(Adicione aqui prints da plataforma, arquitetura desenhada, console cloud ou exemplos de estrutura de dados)\*
-
-
-
 Exemplos:
 
 \- Estrutura de pastas ou buckets
