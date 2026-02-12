@@ -158,7 +158,7 @@ Este projeto pode ser expandido para incluir:
 
 
 
-\*\*Roberto Cesar Oliveira Yanes\*\*  
+\*\*Roberto Cesar Yanes\*\*  
 
 Projeto desenvolvido para fins educacionais na plataforma \*\*DIO\*\*.
 
